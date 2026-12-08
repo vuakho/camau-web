@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Ảnh minh hoạ Mật ong ngâm tắc">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fdfbf7"/><stop offset="1" stop-color="#ecd9b5"/></radialGradient>
+<pattern id="weave" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="18" height="18" fill="#c99a56" opacity=".28"/><rect x="18" y="18" width="18" height="18" fill="#c99a56" opacity=".28"/></pattern>
+<linearGradient id="honey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2ab33"/><stop offset="1" stop-color="#a95f04"/></linearGradient>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<g fill="#1e4633" opacity=".85"><path d="M40 70c70-8 120 20 140 80-70 10-125-18-140-80Z"/><path d="M96 40c52 14 78 52 74 104-50-16-78-52-74-104Z" opacity=".6"/><path d="M762 640c-70-6-118 26-134 88 70 6 122-28 134-88Z"/></g>
+
+<g transform="translate(360 400) scale(1.25)">
+<ellipse cx="0" cy="212" rx="150" ry="20" fill="#2d1a0c" opacity=".16"/>
+<rect x="-82" y="-190" width="164" height="52" rx="10" fill="#1e4633"/>
+<path d="M-70-142h140v22c40 14 66 44 66 84v190c0 34-22 56-58 56H-78c-36 0-58-22-58-56V-36c0-40 26-70 66-84Z" fill="url(#honey)" stroke="#7a4403" stroke-width="5"/>
+<path d="M-108-30v170" stroke="#fdfbf7" stroke-width="14" stroke-linecap="round" opacity=".45"/>
+<rect x="-86" y="12" width="172" height="112" rx="16" fill="#fdfbf7"/><path d="M0 34l30 17v34L0 102l-30-17V51Z" fill="#d9820b"/></g><g transform="translate(565 560)"><circle r="72" fill="#e9941f" stroke="#7a4403" stroke-width="5"/><circle r="50.4" fill="#f6c36a"/><path d="M0 -50.4V50.4M-50.4 0H50.4M-36 -36L36 36M36 -36L-36 36" stroke="#fdfbf7" stroke-width="5"/></g><g transform="translate(215 590)"><circle r="54" fill="#e9941f" stroke="#7a4403" stroke-width="5"/><circle r="37.8" fill="#f6c36a"/><path d="M0 -37.8V37.8M-37.8 0H37.8M-27 -27L27 27M27 -27L-27 27" stroke="#fdfbf7" stroke-width="5"/></g>
+<rect x="300" y="712" width="200" height="46" rx="23" fill="#fdfbf7" opacity=".9"/>
+<text x="400" y="744" font-family="system-ui, sans-serif" font-size="26" text-anchor="middle" fill="#2d1a0c">Ảnh minh hoạ</text>
+</svg>

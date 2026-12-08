@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Ảnh minh hoạ Khô cá kèo">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#fdfbf7"/><stop offset="1" stop-color="#ecd9b5"/></radialGradient>
+<pattern id="weave" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="18" height="18" fill="#c99a56" opacity=".28"/><rect x="18" y="18" width="18" height="18" fill="#c99a56" opacity=".28"/></pattern>
+<linearGradient id="honey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2ab33"/><stop offset="1" stop-color="#a95f04"/></linearGradient>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<g fill="#1e4633" opacity=".85"><path d="M40 70c70-8 120 20 140 80-70 10-125-18-140-80Z"/><path d="M96 40c52 14 78 52 74 104-50-16-78-52-74-104Z" opacity=".6"/><path d="M762 640c-70-6-118 26-134 88 70 6 122-28 134-88Z"/></g>
+<circle cx="400" cy="385" r="286" fill="#2d1a0c" opacity=".10" transform="translate(0 14)"/>
+<circle cx="400" cy="385" r="286" fill="#c99a56"/><circle cx="400" cy="385" r="258" fill="#e6c68c"/>
+<circle cx="400" cy="385" r="258" fill="url(#weave)"/>
+<circle cx="400" cy="385" r="272" fill="none" stroke="#8a5f2c" stroke-width="6" stroke-dasharray="14 30"/>
+<g transform="translate(385 225) scale(1.25 .45)"><g transform="translate(0 0) rotate(-3) scale(1)">
+<path d="M-170 0C-120-62 40-66 120-12L185-52 168 0 185 52 120 12C40 66-120 62-170 0Z" fill="#8d8a82" stroke="#3f3d38" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-110 0H115" stroke="#3f3d38" stroke-width="5" stroke-linecap="round"/>
+<path d="M-70-30l22 30-22 30M-25-36l24 36-24 36M22-34l24 34-24 34M68-24l20 24-20 24" fill="none" stroke="#3f3d38" stroke-width="4" opacity=".65"/>
+<circle cx="-132" cy="-12" r="9" fill="#2d1a0c"/></g></g><g transform="translate(415 270) scale(1.25 .45)"><g transform="translate(0 0) rotate(183) scale(1)">
+<path d="M-170 0C-120-62 40-66 120-12L185-52 168 0 185 52 120 12C40 66-120 62-170 0Z" fill="#8d8a82" stroke="#3f3d38" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-110 0H115" stroke="#3f3d38" stroke-width="5" stroke-linecap="round"/>
+<path d="M-70-30l22 30-22 30M-25-36l24 36-24 36M22-34l24 34-24 34M68-24l20 24-20 24" fill="none" stroke="#3f3d38" stroke-width="4" opacity=".65"/>
+<circle cx="-132" cy="-12" r="9" fill="#2d1a0c"/></g></g><g transform="translate(385 315) scale(1.25 .45)"><g transform="translate(0 0) rotate(-3) scale(1)">
+<path d="M-170 0C-120-62 40-66 120-12L185-52 168 0 185 52 120 12C40 66-120 62-170 0Z" fill="#8d8a82" stroke="#3f3d38" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-110 0H115" stroke="#3f3d38" stroke-width="5" stroke-linecap="round"/>
+<path d="M-70-30l22 30-22 30M-25-36l24 36-24 36M22-34l24 34-24 34M68-24l20 24-20 24" fill="none" stroke="#3f3d38" stroke-width="4" opacity=".65"/>
+<circle cx="-132" cy="-12" r="9" fill="#2d1a0c"/></g></g><g transform="translate(415 360) scale(1.25 .45)"><g transform="translate(0 0) rotate(183) scale(1)">
+<path d="M-170 0C-120-62 40-66 120-12L185-52 168 0 185 52 120 12C40 66-120 62-170 0Z" fill="#8d8a82" stroke="#3f3d38" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-110 0H115" stroke="#3f3d38" stroke-width="5" stroke-linecap="round"/>
+<path d="M-70-30l22 30-22 30M-25-36l24 36-24 36M22-34l24 34-24 34M68-24l20 24-20 24" fill="none" stroke="#3f3d38" stroke-width="4" opacity=".65"/>
+<circle cx="-132" cy="-12" r="9" fill="#2d1a0c"/></g></g><g transform="translate(385 405) scale(1.25 .45)"><g transform="translate(0 0) rotate(-3) scale(1)">
+<path d="M-170 0C-120-62 40-66 120-12L185-52 168 0 185 52 120 12C40 66-120 62-170 0Z" fill="#8d8a82" stroke="#3f3d38" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-110 0H115" stroke="#3f3d38" stroke-width="5" stroke-linecap="round"/>
+<path d="M-70-30l22 30-22 30M-25-36l24 36-24 36M22-34l24 34-24 34M68-24l20 24-20 24" fill="none" stroke="#3f3d38" stroke-width="4" opacity=".65"/>
+<circle cx="-132" cy="-12" r="9" fill="#2d1a0c"/></g></g><g transform="translate(415 450) scale(1.25 .45)"><g transform="translate(0 0) rotate(183) scale(1)">
+<path d="M-170 0C-120-62 40-66 120-12L185-52 168 0 185 52 120 12C40 66-120 62-170 0Z" fill="#8d8a82" stroke="#3f3d38" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-110 0H115" stroke="#3f3d38" stroke-width="5" stroke-linecap="round"/>
+<path d="M-70-30l22 30-22 30M-25-36l24 36-24 36M22-34l24 34-24 34M68-24l20 24-20 24" fill="none" stroke="#3f3d38" stroke-width="4" opacity=".65"/>
+<circle cx="-132" cy="-12" r="9" fill="#2d1a0c"/></g></g><g transform="translate(385 495) scale(1.25 .45)"><g transform="translate(0 0) rotate(-3) scale(1)">
+<path d="M-170 0C-120-62 40-66 120-12L185-52 168 0 185 52 120 12C40 66-120 62-170 0Z" fill="#8d8a82" stroke="#3f3d38" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-110 0H115" stroke="#3f3d38" stroke-width="5" stroke-linecap="round"/>
+<path d="M-70-30l22 30-22 30M-25-36l24 36-24 36M22-34l24 34-24 34M68-24l20 24-20 24" fill="none" stroke="#3f3d38" stroke-width="4" opacity=".65"/>
+<circle cx="-132" cy="-12" r="9" fill="#2d1a0c"/></g></g><g transform="translate(415 540) scale(1.25 .45)"><g transform="translate(0 0) rotate(183) scale(1)">
+<path d="M-170 0C-120-62 40-66 120-12L185-52 168 0 185 52 120 12C40 66-120 62-170 0Z" fill="#8d8a82" stroke="#3f3d38" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-110 0H115" stroke="#3f3d38" stroke-width="5" stroke-linecap="round"/>
+<path d="M-70-30l22 30-22 30M-25-36l24 36-24 36M22-34l24 34-24 34M68-24l20 24-20 24" fill="none" stroke="#3f3d38" stroke-width="4" opacity=".65"/>
+<circle cx="-132" cy="-12" r="9" fill="#2d1a0c"/></g></g>
+<rect x="300" y="712" width="200" height="46" rx="23" fill="#fdfbf7" opacity=".9"/>
+<text x="400" y="744" font-family="system-ui, sans-serif" font-size="26" text-anchor="middle" fill="#2d1a0c">Ảnh minh hoạ</text>
+</svg>
